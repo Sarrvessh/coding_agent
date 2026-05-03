@@ -1,0 +1,199 @@
+{
+  "repo_path": "C:\\Users\\Sarvesh PV\\prb3\\coding_agent\\tasks\\task2_feature",
+  "symbol_index": {
+    "_b64url_encode": {
+      "type": "function",
+      "file": "src\\auth.py",
+      "line_start": 19,
+      "line_end": 20,
+      "parameters": "(data: bytes)",
+      "summary": "def _b64url_encode(data: bytes) -> str:"
+    },
+    "_b64url_decode": {
+      "type": "function",
+      "file": "src\\auth.py",
+      "line_start": 23,
+      "line_end": 25,
+      "parameters": "(s: str)",
+      "summary": "def _b64url_decode(s: str) -> bytes:"
+    },
+    "_sign": {
+      "type": "function",
+      "file": "src\\auth.py",
+      "line_start": 28,
+      "line_end": 31,
+      "parameters": "(payload: str)",
+      "summary": "def _sign(payload: str) -> str:"
+    },
+    "create_token": {
+      "type": "function",
+      "file": "src\\auth.py",
+      "line_start": 34,
+      "line_end": 43,
+      "parameters": "(username: str)",
+      "summary": "Create a signed JWT-like token for the given username."
+    },
+    "verify_token": {
+      "type": "function",
+      "file": "src\\auth.py",
+      "line_start": 46,
+      "line_end": 64,
+      "parameters": "(token: str)",
+      "summary": "Verify a token. Returns the payload dict on success, None on failure."
+    },
+    "login": {
+      "type": "function",
+      "file": "src\\auth.py",
+      "line_start": 67,
+      "line_end": 71,
+      "parameters": "(username: str, password: str)",
+      "summary": "Authenticate user and return a token, or None if credentials invalid."
+    },
+    "quest:\n": {
+      "type": "class",
+      "file": "src\\middleware.py",
+      "line_start": 8,
+      "line_end": 14,
+      "methods": [
+        "init__(s"
+      ],
+      "summary": "Minimal request object."
+    },
+    "init__(s": {
+      "type": "function",
+      "file": "src\\middleware.py",
+      "line_start": 36,
+      "line_end": 37,
+      "parameters": "elf):\n",
+      "summary": "f __init__(self):"
+    },
+    "sponse:\n": {
+      "type": "class",
+      "file": "src\\middleware.py",
+      "line_start": 17,
+      "line_end": 25,
+      "methods": [
+        "init__(s",
+        "repr__(s"
+      ],
+      "summary": "Minimal response object."
+    },
+    "repr__(s": {
+      "type": "function",
+      "file": "src\\middleware.py",
+      "line_start": 24,
+      "line_end": 25,
+      "parameters": "elf):\n",
+      "summary": "f __repr__(self):"
+    },
+    "ddleware:\n": {
+      "type": "class",
+      "file": "src\\middleware.py",
+      "line_start": 28,
+      "line_end": 69,
+      "methods": [
+        "init__(s",
+        "ocess(s"
+      ],
+      "summary": "Request middleware chain."
+    },
+    "ocess(s": {
+      "type": "function",
+      "file": "src\\middleware.py",
+      "line_start": 39,
+      "line_end": 69,
+      "parameters": "elf, request: Request) -",
+      "summary": "Process an incoming request through all middleware layers."
+    },
+    "st_login_valid_credentials()": {
+      "type": "function",
+      "file": "tests\\test_auth.py",
+      "line_start": 13,
+      "line_end": 16,
+      "parameters": ":\n",
+      "summary": "f test_login_valid_credentials():"
+    },
+    "st_login_invalid_credentials()": {
+      "type": "function",
+      "file": "tests\\test_auth.py",
+      "line_start": 19,
+      "line_end": 21,
+      "parameters": ":\n",
+      "summary": "f test_login_invalid_credentials():"
+    },
+    "st_verify_token_valid()": {
+      "type": "function",
+      "file": "tests\\test_auth.py",
+      "line_start": 24,
+      "line_end": 28,
+      "parameters": ":\n",
+      "summary": "f test_verify_token_valid():"
+    },
+    "st_middleware_blocks_unauthenticated()": {
+      "type": "function",
+      "file": "tests\\test_auth.py",
+      "line_start": 31,
+      "line_end": 36,
+      "parameters": ":\n",
+      "summary": "f test_middleware_blocks_unauthenticated():"
+    },
+    "st_middleware_allows_public_paths()": {
+      "type": "function",
+      "file": "tests\\test_auth.py",
+      "line_start": 39,
+      "line_end": 43,
+      "parameters": ":\n",
+      "summary": "f test_middleware_allows_public_paths():"
+    }
+  },
+  "file_symbols": {
+    "conftest.py": [],
+    "src\\__init__.py": [],
+    "src\\auth.py": [
+      "_b64url_encode",
+      "_b64url_decode",
+      "_sign",
+      "create_token",
+      "verify_token",
+      "login"
+    ],
+    "src\\middleware.py": [
+      "quest:\n",
+      "init__(s",
+      "sponse:\n",
+      "repr__(s",
+      "ddleware:\n",
+      "ocess(s"
+    ],
+    "tests\\test_auth.py": [
+      "st_login_valid_credentials()",
+      "st_login_invalid_credentials()",
+      "st_verify_token_valid()",
+      "st_middleware_blocks_unauthenticated()",
+      "st_middleware_allows_public_paths()"
+    ]
+  },
+  "file_summary": {
+    "conftest.py": "This `conftest.py` file modifies the Python import path by inserting its own directory at the beginning of `sys.path`, ensuring that modules located in the same directory can be imported without additional configuration. It does not define any functions, classes, or variables, so it has no explicit exports\u2014its sole purpose is the side effect of altering the module search path.",
+    "src\\__init__.py": "This file is an empty `__init__.py` that marks the `src` directory as a Python package, enabling imports from its submodules. It has no exports or functionality of its own.",
+    "src\\auth.py": "This Python file implements a simple JWT-based authentication system using HMAC-SHA256 signing, with an in-memory user store for demo purposes. Its main exports are the `create_token`, `verify_token`, and `login` functions, which handle token generation, validation, and user authentication respectively.",
+    "src\\middleware.py": "This file implements a request middleware chain that performs authentication (via JWT token verification) and rate limiting (sliding window of 10 requests per minute per IP). Its main exports are the `Request`, `Response`, and `Middleware` classes.",
+    "tests\\test_auth.py": "This file contains unit tests for the authentication logic (login, token creation/verification) and middleware request processing, verifying that valid credentials produce tokens, invalid credentials are rejected, and the middleware correctly blocks unauthenticated requests while allowing public paths. Its main exports are the test functions `test_login_valid_credentials`, `test_login_invalid_credentials`, `test_verify_token_valid`, `test_middleware_blocks_unauthenticated`, and `test_middleware_allows_public_paths`."
+  },
+  "dep_graph": {
+    "conftest.py": [],
+    "src\\__init__.py": [],
+    "src\\auth.py": [],
+    "src\\middleware.py": [
+      "src\\auth.py"
+    ],
+    "tests\\test_auth.py": [
+      "src\\middleware.py",
+      "src\\auth.py"
+    ]
+  },
+  "sm_token_usage": {
+    "input": 1500,
+    "output": 901
+  }
+}

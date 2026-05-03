@@ -1,0 +1,290 @@
+{
+  "repo_path": "C:\\Users\\Sarvesh PV\\prb3\\coding_agent\\tasks\\task3_refactor",
+  "symbol_index": {
+    "get_connection": {
+      "type": "function",
+      "file": "src\\db.py",
+      "line_start": 10,
+      "line_end": 17,
+      "parameters": "()",
+      "summary": "Return a module-level SQLite connection (create if needed)."
+    },
+    "reset_connection": {
+      "type": "function",
+      "file": "src\\db.py",
+      "line_start": 20,
+      "line_end": 26,
+      "parameters": "(db_path: str = \":memory:\")",
+      "summary": "Reset the connection (used in tests to get a fresh in-memory DB)."
+    },
+    "_init_schema": {
+      "type": "function",
+      "file": "src\\db.py",
+      "line_start": 29,
+      "line_end": 47,
+      "parameters": "(conn: sqlite3.Connection)",
+      "summary": "def _init_schema(conn: sqlite3.Connection):"
+    },
+    "derRepository:\n": {
+      "type": "class",
+      "file": "src\\orders.py",
+      "line_start": 6,
+      "line_end": 42,
+      "methods": [
+        "init__(s",
+        "eate(s",
+        "t_by_id(s",
+        "t_for_user(s",
+        "date_status(s",
+        "lete(s"
+      ],
+      "summary": "Repository for order persistence."
+    },
+    "init__(s": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 9,
+      "line_end": 10,
+      "parameters": "elf, connection):\n",
+      "summary": "f __init__(self, connection):"
+    },
+    "eate(s": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 12,
+      "line_end": 17,
+      "parameters": "elf, username: str, email: str) -",
+      "summary": "f create(self, username: str, email: str) -> int:"
+    },
+    "t_by_id(s": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 19,
+      "line_end": 23,
+      "parameters": "elf, user_id: int) -",
+      "summary": "f get_by_id(self, user_id: int) -> dict | None:"
+    },
+    "t_for_user(s": {
+      "type": "function",
+      "file": "src\\orders.py",
+      "line_start": 26,
+      "line_end": 30,
+      "parameters": "elf, user_id: int) -",
+      "summary": "f get_for_user(self, user_id: int) -> list[dict]:"
+    },
+    "date_status(s": {
+      "type": "function",
+      "file": "src\\orders.py",
+      "line_start": 32,
+      "line_end": 37,
+      "parameters": "elf, order_id: int, status: str) -",
+      "summary": "f update_status(self, order_id: int, status: str) -> bool:"
+    },
+    "lete(s": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 38,
+      "line_end": 41,
+      "parameters": "elf, user_id: int) -",
+      "summary": "f delete(self, user_id: int) -> bool:"
+    },
+    "epo()": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 52,
+      "line_end": 53,
+      "parameters": ":\n",
+      "summary": "f _repo():"
+    },
+    "erRepository:\n": {
+      "type": "class",
+      "file": "src\\users.py",
+      "line_start": 6,
+      "line_end": 45,
+      "methods": [
+        "init__(s",
+        "eate(s",
+        "t_by_id(s",
+        "t_by_username(s",
+        "date_email(s",
+        "lete(s",
+        "st_all(s"
+      ],
+      "summary": "Repository for user persistence."
+    },
+    "t_by_username(s": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 25,
+      "line_end": 29,
+      "parameters": "elf, username: str) -",
+      "summary": "f get_by_username(self, username: str) -> dict | None:"
+    },
+    "date_email(s": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 31,
+      "line_end": 36,
+      "parameters": "elf, user_id: int, new_email: str) -",
+      "summary": "f update_email(self, user_id: int, new_email: str) -> bool:"
+    },
+    "st_all(s": {
+      "type": "function",
+      "file": "src\\users.py",
+      "line_start": 43,
+      "line_end": 45,
+      "parameters": "elf) -",
+      "summary": "f list_all(self) -> list[dict]:"
+    },
+    "esh_db()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 21,
+      "line_end": 25,
+      "parameters": ":\n",
+      "summary": "Reset to a clean in-memory DB before each test."
+    },
+    "st_create_and_retrieve_user()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 28,
+      "line_end": 33,
+      "parameters": ":\n",
+      "summary": "f test_create_and_retrieve_user():"
+    },
+    "st_get_user_by_username()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 36,
+      "line_end": 40,
+      "parameters": ":\n",
+      "summary": "f test_get_user_by_username():"
+    },
+    "st_update_user_email()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 43,
+      "line_end": 48,
+      "parameters": ":\n",
+      "summary": "f test_update_user_email():"
+    },
+    "st_delete_user()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 51,
+      "line_end": 55,
+      "parameters": ":\n",
+      "summary": "f test_delete_user():"
+    },
+    "st_list_users()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 58,
+      "line_end": 63,
+      "parameters": ":\n",
+      "summary": "f test_list_users():"
+    },
+    "st_create_and_retrieve_order()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 66,
+      "line_end": 73,
+      "parameters": ":\n",
+      "summary": "f test_create_and_retrieve_order():"
+    },
+    "st_get_orders_for_user()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 76,
+      "line_end": 83,
+      "parameters": ":\n",
+      "summary": "f test_get_orders_for_user():"
+    },
+    "st_update_order_status()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 86,
+      "line_end": 92,
+      "parameters": ":\n",
+      "summary": "f test_update_order_status():"
+    },
+    "st_delete_order()": {
+      "type": "function",
+      "file": "tests\\test_db.py",
+      "line_start": 95,
+      "line_end": 100,
+      "parameters": ":\n",
+      "summary": "f test_delete_order():"
+    }
+  },
+  "file_symbols": {
+    "conftest.py": [],
+    "src\\__init__.py": [],
+    "src\\db.py": [
+      "get_connection",
+      "reset_connection",
+      "_init_schema"
+    ],
+    "src\\orders.py": [
+      "derRepository:\n",
+      "init__(s",
+      "eate(s",
+      "t_by_id(s",
+      "t_for_user(s",
+      "date_status(s",
+      "lete(s",
+      "epo()"
+    ],
+    "src\\users.py": [
+      "erRepository:\n",
+      "init__(s",
+      "eate(s",
+      "t_by_id(s",
+      "t_by_username(s",
+      "date_email(s",
+      "lete(s",
+      "st_all(s",
+      "epo()"
+    ],
+    "tests\\test_db.py": [
+      "esh_db()",
+      "st_create_and_retrieve_user()",
+      "st_get_user_by_username()",
+      "st_update_user_email()",
+      "st_delete_user()",
+      "st_list_users()",
+      "st_create_and_retrieve_order()",
+      "st_get_orders_for_user()",
+      "st_update_order_status()",
+      "st_delete_order()"
+    ]
+  },
+  "file_summary": {
+    "conftest.py": "This `conftest.py` file modifies the Python import path by inserting its own directory at the beginning of `sys.path`, allowing modules in that directory to be imported without additional configuration. Its main export is the side effect of this path modification, rather than any explicit functions or classes.",
+    "src\\__init__.py": "This file marks the `src` directory as a Python package, allowing it to be imported as a module. It contains no code and has no exports.",
+    "src\\db.py": "This Python file provides a module-level SQLite connection manager that initializes a database with `users` and `orders` tables, using an in-memory database by default or a path from the `DB_PATH` environment variable. Its main exports are the `get_connection()` function for obtaining the singleton connection and the `reset_connection()` function for testing purposes.",
+    "src\\orders.py": "This file implements an `OrderRepository` class that performs CRUD operations (create, read, update, delete) on an `orders` table using inline raw SQL, and exposes module-level wrapper functions (`create_order`, `get_order_by_id`, `get_orders_for_user`, `update_order_status`, `delete_order`) for backward compatibility. Its main exports are the `OrderRepository` class and those five convenience functions.",
+    "src\\users.py": "This Python file defines a `UserRepository` class for performing CRUD operations on a `users` table in a SQLite database using raw SQL queries, and its main exports are the module-level wrapper functions: `create_user`, `get_user_by_id`, `get_user_by_username`, `update_user_email`, `delete_user`, and `list_users`.",
+    "tests\\test_db.py": "This file contains integration tests for user and order operations, using an in-memory SQLite database that is reset before each test via the `fresh_db` fixture. Its main exports are the test functions (`test_create_and_retrieve_user`, `test_get_user_by_username`, `test_update_user_email`, `test_delete_user`, `test_list_users`, `test_create_and_retrieve_order`, `test_get_orders_for_user`, `test_update_order_status`, `test_delete_order`) and the `fresh_db` fixture."
+  },
+  "dep_graph": {
+    "conftest.py": [],
+    "src\\__init__.py": [],
+    "src\\db.py": [],
+    "src\\orders.py": [
+      "src\\db.py"
+    ],
+    "src\\users.py": [
+      "src\\db.py"
+    ],
+    "tests\\test_db.py": [
+      "src\\db.py",
+      "src\\orders.py",
+      "src\\users.py"
+    ]
+  },
+  "sm_token_usage": {
+    "input": 2343,
+    "output": 947
+  }
+}

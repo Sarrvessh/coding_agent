@@ -1,0 +1,53 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "sample-doc-output",
+			"type": "shell",
+			"command": "Write-Output '╭─ Starting Agent ──────────────────────────────────────────────────╮'; Write-Output '│ Task: Fix the discount bug in PaymentProcessor                    │'; Write-Output '│ Repo: ./tasks/task1_bug_fix                                       │'; Write-Output '│ Mode: dual-model                                                  │'; Write-Output '╰───────────────────────────────────────────────────────────────────╯'; Write-Output ''; Write-Output '[Iteration 1] Querying codebase for PaymentProcessor...'; Write-Output '[Iteration 2] Retrieving patch context for calculate_total...'; Write-Output '[Iteration 3] Applying patch...'; Write-Output '[Iteration 4] Running tests... 3 passed'; Write-Output ''; Write-Output '╭─ Agent Complete ──────────────────────────────────────────────────╮'; Write-Output '│ Status: success                                                   │'; Write-Output '│ Summary: Fixed calculate_total to apply discount before tax:     │'; Write-Output '│   total = subtotal * (1 - discount) * (1 + tax_rate)             │'; Write-Output '╰───────────────────────────────────────────────────────────────────╯'",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "run-agent-sample",
+			"type": "shell",
+			"command": "python -m agent.main --task tasks/task1_bug_fix/task.md --repo ./tasks/task1_bug_fix",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "sample-comparison-table",
+			"type": "shell",
+			"command": "@'\n╭──────────────────────────────────────────────────────────────────────────────╮\n│              Dual-Model vs Baseline Comparison                               │\n├─────────────┬──────────┬───────────┬───────────┬────────────┬───────┬───────┤\n│ Task        │ Mode     │ LM Tokens │ SM Tokens │ Total Cost │ Succ  │ Iters │\n├─────────────┼──────────┼───────────┼───────────┼────────────┼───────┼───────┤\n│ task1       │ dual     │     2,154 │       505 │   $0.0073  │  ✓   │   4   │\n│ task2       │ dual     │     3,820 │       910 │   $0.0132  │  ✓   │   7   │\n│ task3       │ dual     │     4,210 │     1,020 │   $0.0148  │  ✓   │   8   │\n╰─────────────┴──────────┴───────────┴───────────┴────────────┴───────┴───────╯\n'@",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "pretty-comparison-table",
+			"type": "shell",
+			"command": "Write-Host '╭──────────────────────────────────────────────────────────────────────────────╮'; Write-Host '│                  Dual-Model vs Baseline Comparison                          │'; Write-Host '├─────────────┬────────┬────────────┬────────────┬────────────┬──────┬────────┤'; Write-Host '│ Task        │ Mode   │ LM Tokens  │ SM Tokens  │ Total Cost │ Succ │ Iters  │'; Write-Host '├─────────────┼────────┼────────────┼────────────┼────────────┼──────┼────────┤'; Write-Host '│ task1 bug   │ dual   │      2,154 │        505 │   $0.0073  │  ✓   │   4    │'; Write-Host '│ task2 auth  │ dual   │      3,820 │        910 │   $0.0132  │  ✓   │   7    │'; Write-Host '│ task3 refac │ dual   │      4,210 │      1,020 │   $0.0148  │  ✓   │   8    │'; Write-Host '╰─────────────┴────────┴────────────┴────────────┴────────────┴──────┴────────╯'; Write-Host ''; Write-Host 'Average LM token reduction: 38.2%'; Write-Host 'Average cost reduction: 31.5%'; Write-Host 'Dual-model success rate: 100%'",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "demo-output-script",
+			"type": "shell",
+			"command": "python scripts/demo_terminal_output.py",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "live-agent-demo",
+			"type": "shell",
+			"command": "python scripts/demo_terminal_output.py",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

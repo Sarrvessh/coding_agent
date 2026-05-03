@@ -1,0 +1,140 @@
+{
+  "repo_path": "C:\\Users\\Sarvesh PV\\prb3\\coding_agent\\tasks\\task1_bug_fix",
+  "symbol_index": {
+    "PaymentProcessor": {
+      "type": "class",
+      "file": "src\\payment.py",
+      "line_start": 6,
+      "line_end": 43,
+      "methods": [
+        "__init__",
+        "calculate_total",
+        "calculate_item_total"
+      ],
+      "summary": "Processes payments and applies promotional discounts."
+    },
+    "__init__": {
+      "type": "function",
+      "file": "src\\payment.py",
+      "line_start": 9,
+      "line_end": 10,
+      "parameters": "(self, tax_rate: float = 0.08)",
+      "summary": "def __init__(self, tax_rate: float = 0.08):"
+    },
+    "calculate_total": {
+      "type": "function",
+      "file": "src\\payment.py",
+      "line_start": 12,
+      "line_end": 37,
+      "parameters": "(self, items: list[dict], discount: float = 0.0)",
+      "summary": "Calculate the total cost of items after discount and tax."
+    },
+    "calculate_item_total": {
+      "type": "function",
+      "file": "src\\payment.py",
+      "line_start": 39,
+      "line_end": 43,
+      "parameters": "(self, price: float, quantity: int)",
+      "summary": "Calculate total for a single line item without discount or tax."
+    },
+    "round_currency": {
+      "type": "function",
+      "file": "src\\utils.py",
+      "line_start": 6,
+      "line_end": 8,
+      "parameters": "(amount: float)",
+      "summary": "Round a monetary amount to 2 decimal places using banker's rounding."
+    },
+    "validate_amount": {
+      "type": "function",
+      "file": "src\\utils.py",
+      "line_start": 11,
+      "line_end": 16,
+      "parameters": "(amount: float)",
+      "summary": "Return True if amount is a non-negative finite number."
+    },
+    "validate_discount": {
+      "type": "function",
+      "file": "src\\utils.py",
+      "line_start": 19,
+      "line_end": 21,
+      "parameters": "(discount: float)",
+      "summary": "Return True if discount is in the range [0.0, 1.0]."
+    },
+    "format_currency": {
+      "type": "function",
+      "file": "src\\utils.py",
+      "line_start": 24,
+      "line_end": 26,
+      "parameters": "(amount: float, symbol: str = \"$\")",
+      "summary": "Format a monetary amount as a currency string."
+    },
+    "st_calculate_total_with_discount()": {
+      "type": "function",
+      "file": "tests\\test_payment.py",
+      "line_start": 11,
+      "line_end": 20,
+      "parameters": ":\n",
+      "summary": "10% discount on $100 subtotal with 8% tax."
+    },
+    "st_calculate_total_no_discount()": {
+      "type": "function",
+      "file": "tests\\test_payment.py",
+      "line_start": 23,
+      "line_end": 29,
+      "parameters": ":\n",
+      "summary": "No discount: total = subtotal * (1 + tax_rate). Should work with both formulas."
+    },
+    "st_calculate_total_multiple_items_with_discount()": {
+      "type": "function",
+      "file": "tests\\test_payment.py",
+      "line_start": 32,
+      "line_end": 45,
+      "parameters": ":\n",
+      "summary": "Multiple items with 20% discount and 8% tax."
+    }
+  },
+  "file_symbols": {
+    "conftest.py": [],
+    "src\\__init__.py": [],
+    "src\\payment.py": [
+      "PaymentProcessor",
+      "__init__",
+      "calculate_total",
+      "calculate_item_total"
+    ],
+    "src\\utils.py": [
+      "round_currency",
+      "validate_amount",
+      "validate_discount",
+      "format_currency"
+    ],
+    "tests\\test_payment.py": [
+      "st_calculate_total_with_discount()",
+      "st_calculate_total_no_discount()",
+      "st_calculate_total_multiple_items_with_discount()"
+    ]
+  },
+  "file_summary": {
+    "conftest.py": "This file modifies Python's module search path by inserting the directory containing `conftest.py` at the beginning of `sys.path`, enabling imports from that directory during testing. It does not export any functions, classes, or variables; its sole purpose is to set up the import environment for pytest.",
+    "src\\__init__.py": "This file is an empty `__init__.py` that simply marks the `src` directory as a Python package, enabling imports from its submodules. It has no exports or functionality of its own.",
+    "src\\payment.py": "This module implements a `PaymentProcessor` class that calculates payment totals for a list of items, applying a fractional discount and a configurable tax rate. Its main export is the `PaymentProcessor` class, which provides `calculate_total` and `calculate_item_total` methods.",
+    "src\\utils.py": "This file provides currency rounding and validation utilities, including functions to round monetary amounts to two decimal places using banker's rounding (`round_currency`), validate non-negative finite amounts (`validate_amount`), validate discounts within [0.0, 1.0] (`validate_discount`), and format amounts as currency strings (`format_currency`). Its main exports are the functions `round_currency`, `validate_amount`, `validate_discount`, and `format_currency`.",
+    "tests\\test_payment.py": "This file contains unit tests for the `PaymentProcessor` class's `calculate_total` method, verifying correct total calculation with and without discounts while accounting for tax. Its main exports are the three test functions: `test_calculate_total_with_discount`, `test_calculate_total_no_discount`, and `test_calculate_total_multiple_items_with_discount`."
+  },
+  "dep_graph": {
+    "conftest.py": [],
+    "src\\__init__.py": [],
+    "src\\payment.py": [
+      "src\\utils.py"
+    ],
+    "src\\utils.py": [],
+    "tests\\test_payment.py": [
+      "src\\payment.py"
+    ]
+  },
+  "sm_token_usage": {
+    "input": 1366,
+    "output": 817
+  }
+}
